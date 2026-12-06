@@ -9,10 +9,9 @@ predict which of 18 language models generated a given text (Kaggle competition
 "Name that LLM") and to understand which models are easy or hard to tell apart.
 
 ## Data
-- `train copy.csv`: 2,699 texts with columns `id`, `prompt_id`, `text`, `model`
+- `train.csv`: 2,699 texts with columns `id`, `prompt_id`, `text`, `model`
   (18 models, about 150 texts each, 150 prompts, 36 to 274 words per text)
-- `test copy.csv`: only a 3-row sample without labels. The full test file has to be
-  downloaded from the Kaggle competition page to make a real submission.
+- `test.csv`: ~4,000 hidden test passages written by the same 18 models for unseen prompts, evaluated on balanced accuracy.
 
 ## Files
 - `IDS2026_HW07.ipynb`: project setup, business understanding and first data exploration
