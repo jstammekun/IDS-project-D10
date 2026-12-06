@@ -17,7 +17,7 @@ predict which of 18 language models generated a given text (Kaggle competition
 ## Files
 - `IDS2026_HW07.ipynb`: project setup, business understanding and first data exploration
 - `IDS2026_HW10.ipynb`: data preparation, modeling, evaluation and graphs
-- `train copy.csv`, `test copy.csv`: the data used in the notebooks
+- `train.csv`, `test.csv`: the data used in the notebooks
 - `README.md`: this file
 
 ## Method
