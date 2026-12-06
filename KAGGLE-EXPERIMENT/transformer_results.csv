@@ -1,0 +1,30 @@
+Model,Accuracy
+Large Transformer + Ensemble 0.3,0.49444444444444446
+Large Transformer + Ensemble 0.2,0.48518518518518516
+Epoch 2 + Ensemble 0.2,0.48518518518518516
+Combined Epochs 0.3/0.2,0.48333333333333334
+Ensemble + Transformer 0.4,0.48333333333333334
+Large Transformer + Ensemble 0.4,0.48333333333333334
+Epoch 2 + Ensemble 0.3,0.47962962962962963
+Combined Epochs 0.1/0.2,0.4777777777777778
+Combined Epochs 0.2/0.1,0.4777777777777778
+Ensemble + Transformer 0.5,0.4777777777777778
+Epoch 2 + Ensemble 0.4,0.4759259259259259
+Combined Epochs 0.1/0.1,0.4759259259259259
+Large Transformer + Ensemble 0.5,0.4759259259259259
+Large Transformer + Ensemble 0.1,0.4759259259259259
+Ensemble + Transformer 0.3,0.4740740740740741
+Combined Epochs 0.2/0.2,0.4740740740740741
+Ensemble + Transformer 0.2,0.4740740740740741
+Epoch 2 + Ensemble 0.1,0.4722222222222222
+Ensemble + Transformer 0.6,0.4722222222222222
+Combined Epochs 0.3/0.1,0.4703703703703704
+Ensemble + Transformer 0.7,0.4666666666666667
+Ensemble + Transformer 0.1,0.4666666666666667
+Combined Epochs 0.2/0.3,0.4666666666666667
+Previous Ensemble,0.4648148148148148
+Epoch 2 + Ensemble 0.5,0.46111111111111114
+Epoch 2 + Ensemble 0.6,0.4388888888888889
+Epoch 2 + Ensemble 0.7,0.42407407407407405
+Transformer 1000 texts,0.39444444444444443
+DistilRoBERTa,0.22592592592592592
