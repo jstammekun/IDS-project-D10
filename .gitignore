@@ -1,12 +1,19 @@
-# Andmed ja mudelikaalud (ärge laadige neid Git-i!)
-data/
+# Local input data and model weights; canonical small CSVs are whitelisted below.
+data/*
 input/
 output/
+outputs/*
 *.csv
 *.parquet
 *.pt
 *.safetensors
 *.bin
+
+# Canonical small inputs and preserved historical experiment results
+!data/train.csv
+!data/test_sample.csv
+!outputs/legacy/
+!outputs/legacy/**
 
 # Pythoni vahemälud
 __pycache__/

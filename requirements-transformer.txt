@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# Install a platform-specific PyTorch build instead if CUDA acceleration is required.
+torch
+transformers
